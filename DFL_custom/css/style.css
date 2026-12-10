@@ -1,0 +1,166 @@
+@charset "UTF-8";
+
+*{
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 100%;
+}
+body{
+    font-family: sans-serif;
+    color: #707070;
+}
+
+img{
+    max-width: 100%;
+    vertical-align: bottom;
+}
+li{
+    list-style-type: none;
+}
+
+a{
+    text-decoration: none;
+    color:#434343;
+}
+
+a:hover{
+    opacity: .7;
+}
+
+/* header */
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px 20px;
+    background-color: #333;
+}
+
+header .logo{
+    max-width: 190px;
+    line-height: 0;
+}
+
+header .logo a{
+    display: block;
+}
+header .logo img{
+  height: 100px;
+}
+
+header .nav{
+    display: flex;
+    align-items: center;
+}
+
+header .nav li{
+    font-size: 14px;
+    margin-left: 40px;
+    
+}
+header .nav a{
+  color: #fff;
+}
+
+.main_visual{
+    margin-bottom: 80px;
+}
+.main_visual img{
+  width: 100%;
+}
+.introduction{
+    margin-bottom: 80px;
+    text-align: center;
+    
+}
+
+.introduction .catchphrase{
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 80px;
+}
+
+.introduction .text{
+    font-size: 14px;
+}
+
+.section_title {
+  font-weight: normal;
+  margin-bottom: 40px;
+}
+
+.section_title .en {
+  display: block;
+  font-size: 40px;
+}
+
+.section_title .ja {
+  display: block;
+  font-size: 14px;
+}
+
+/*----------------------
+Profile
+----------------------*/
+#profile {
+  display: flex;
+  align-items: center;
+  margin-bottom: 120px;
+  background-color: #c1c1c1;
+}
+#profile .img {
+  width: 50%;
+}
+#profile .detail {
+  width: 50%;
+  padding-left: 80px;
+}
+#profile .detail p {
+  font-size: 14px;
+  line-height: 2;
+}
+
+#works {
+  margin-bottom: 120px;
+}
+.works{
+  background-color: #c1c1c1;
+}
+
+/*** Flexbox配置 ***/
+.works_list {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+
+/*** 横幅と余白 ***/
+.works_list li {
+  width: 32%;
+  margin-right: 2%;
+}
+.works_list li p{
+  text-align: center;
+  color: #333;
+}
+
+.works_list li:nth-child(3n) {
+  margin-right: 0;
+}
+
+.works_list li:nth-of-type(n + 4) {
+  margin-top: 2%;
+}
+footer{
+    font-size: 12px;
+    padding-bottom: 20px;
+    text-align: center;
+    background-color: #c1c1c1;
+}
+
+footer .copyright{
+    font-size: large;
+}

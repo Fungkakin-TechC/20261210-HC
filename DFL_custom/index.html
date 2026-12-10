@@ -1,0 +1,74 @@
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Qwen AIについての紹介">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Qwen_logo.svg/3840px-Qwen_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail">
+     <link rel="apple-touch-icon" href="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Qwen_logo.svg/3840px-Qwen_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail">
+     <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+     <link rel="stylesheet" href="css/style.css">
+    <title>Qwen4-35B-A3B</title>
+</head>
+<body>
+    <header class="wrapper">
+        <h1 class="logo"><a href="index.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Qwen_logo.svg/3840px-Qwen_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="Qwen"></a></h1>
+        <nav>
+            <ul class="nav">
+                <li><a href="#profile">Model</a></li>
+                <li><a href="#works">perfroments</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="wrapper">
+        <div class="main_visual">
+            <img src="img/main.jpg">
+        </div>
+        <div class="introduction">
+            <p class="catch_phrase"> Qwen4-35B-A3Bの特徴</p>
+            <p class="text">過酷なローカル環境でも素早く作動可能、miniPCからサーバー級まで100%以上の性能が上昇</p>
+        </div>
+
+        <section id="profile">
+            <div class="img">
+                <img src="https://substackcdn.com/image/fetch/$s_!fGxK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd104d33f-00fd-4d49-a1d5-7bcad8bf9452_1456x816.png" alt="model_introduce">
+            </div>
+            <div class="detail">
+                <h2 class="section_title">
+                    <span class="en">model</span>
+                    <span class="ja">モデル</span>
+                </h2>
+                <p>Qwen4-35b-A3Bは35B（350億）パラメータのMoEモデルで、<br>
+                    1トークン生成時に稼働するのは約3B（30億）のみ。<br>追加のN-gram埋め込みやマルチトークン予測ヘッドなどを備え、<br>
+                    高い推論効率を実現しています。</p>
+            </div>
+        </section>
+        <section id="works" class="works">
+            <h2 class="section_title">
+            <span class="en">perfroments</span>
+            <span class="ja">性能</span>
+            </h2>
+            <ul class="works_list">
+                <li><img src="https://preview.redd.it/honest-qwen4-35b-a3b-benchmarks-on-strata-12gb-rtx-3080-ti-v0-7g1l8ljbyl5i1.png?width=1080&crop=smart&auto=webp&s=0765b063be151f344a61087fc05be22d4df925b9" alt="works1">
+                    <p>Strataサーバーでbenchmark</p></li>
+                <li><img src="https://preview.redd.it/qwen4-35b-a3b-benchmarks-evaluations-t-s-stats-feedback-v0-5k0csp4a3k5i1.png?width=2240&format=png&auto=webp&s=1d4148302b45552f05378504ea82ccf753b3a56e" alt="works2">
+                    <p>llama.cppにRTX5070tiでbenchmark</p></li>
+                <li><img src="https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Hermes-GGUF/resolve/main/results/paired-preview.png" alt="works3">
+                    <p>Automic ChatにA100でbenchmark</p></li>
+                <li><img src="https://preview.redd.it/qwen4-35b-a3b-benchmarks-evaluations-t-s-stats-feedback-v0-bvzogammzj5i1.png?width=1600&format=png&auto=webp&s=73d9f8262aa692e796e5395a7f0b58d38afc5801" alt="works4">
+                    <p>llama.cppで2338token/s　cool start</p></li>
+                <li><img src="img/mac.png" alt="works5">
+                    <p>MACでbenchmark</p></li>
+                <li><img src="img/MTP.jpg" alt="works6">
+                    <p>MTPあるとなし時のスピード差</p></li>
+            </ul>
+        </section>
+
+    </main>
+    <footer class="wrapper">
+        <small class="copy_right">&copy; Qwen model qwen4-35B-A3B</small>
+    </footer>
+
+
+    
+</body>
+</html>
